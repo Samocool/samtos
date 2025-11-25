@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sign Up - SamTos Express</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>SamTos Express</h1></header>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="login.html">Log In</a>
+</nav>
+<div class="container">
+  <div class="card">
+    <h2>Create Account</h2>
+    <form method="POST" action="signup.php">
+      <label>Email</label>
+      <input type="email" name="email" required>
+      <label>Password</label>
+      <input type="password" name="password" required>
+      <label>Register as</label>
+      <select name="role">
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+      </select>
+      <button type="submit">Sign Up</button>
+    </form>
+  </div>
+</div>
+</body>
+</html>

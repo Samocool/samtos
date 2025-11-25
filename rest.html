@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reset Password - SamTos Express</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>SamTos Express</h1></header>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="login.html">Log In</a>
+</nav>
+<div class="container">
+  <div class="card">
+    <h2>Reset Password</h2>
+    <form method="POST" action="reset.php">
+      <label>Email</label>
+      <input type="email" name="email" required>
+      <label>New Password</label>
+      <input type="password" name="new_password" required>
+      <button type="submit">Reset</button>
+    </form>
+  </div>
+</div>
+</body>
+</html>
